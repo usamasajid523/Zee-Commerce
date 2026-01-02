@@ -1,0 +1,6 @@
+# Sensitive configuration files
+assets/admin/push_config.json
+**/push_config.json
+
+# Firebase/Google Cloud credentials
+**/*service*account*.json
